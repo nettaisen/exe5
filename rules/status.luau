@@ -294,8 +294,8 @@ local status = {
         hp_loss = "gauge",
         -- A player hears its own navi's hit as `own_hit`, another's as `hit`, as EXE6's.
         hit_sound = "by_console",
-        -- A barrier stands still while paused; wind, or the hit flags 0xA20, pop it (EXE6's code).
-        barrier = { stops_while_paused = true, wind = "pops" },
+        -- 0x08017530: only raw hit flag 0x20 removes the barrier. A push or pull alone leaves it up.
+        barrier = { stops_while_paused = true, wind = "takes_away" },
         -- Its defensive chips (0x08029A60): AntiDmg, or the trap the navi's status arms, catches a hit of any damage
         -- (one of none passes); AntiSwrd any sword's hit (the hit flags 0x2000). A caught hit leaves the navi's pending
         -- requests (0x08029AE0 zeroes the hit alone): a move that ended on ice that tick slides.

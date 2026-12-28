@@ -17,6 +17,8 @@
 
 [navis]
 megaman = { picture = { set = "trophies", number = 6 }, box = [66, 80, 446, 446], focus = 0.12 }
+# (Not a navi of the content: MegaMan where he starts dark. EXE4's picture, as EXE5 has none.)
+dark_megaman = { picture = { set = "bn4", number = 62 }, middle = [940, 331], tall = 290, ground = 0x6B39B5, smoke = true }
 
 [forms]
 proto_soul = { picture = { set = "bn5", number = 60 }, middle = [1165, 297], tall = 436, ground = 0xAD0000, face = { middle = [1165, 258], tall = 276 }, name = { en = "Proto", ja = "ブルース", zh-Hans = "布鲁斯", zh-Hant = "布魯斯" } }
@@ -50,6 +52,7 @@ toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1218, 301], tall
 # The navis whole, as the battle's banners and a match's result show them: each one's own head, its middle and how tall.
 [party]
 megaman = { picture = { set = "bn5", number = 59 }, head = { middle = [960, 200], tall = 175 } }
+dark_megaman = { picture = { set = "bn4", number = 62 }, head = { middle = [940, 305], tall = 126 }, smoke = true }
 protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 } }
 magnetman = { picture = { set = "bn5", number = 108 }, head = { middle = [1010, 317], tall = 175 } }
 gyroman = { picture = { set = "bn5", number = 111 }, head = { middle = [1038, 360], tall = 115 } }

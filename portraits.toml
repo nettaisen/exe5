@@ -17,7 +17,6 @@
 
 [navis]
 megaman = { picture = { set = "trophies", number = 6 }, box = [66, 80, 446, 446], focus = 0.12 }
-dark_megaman = { picture = { set = "bn4", number = 62 }, middle = [940, 331], tall = 290, ground = 0x6B39B5, smoke = true }
 
 [forms]
 proto_soul = { picture = { set = "bn5", number = 60 }, middle = [1165, 297], tall = 436, ground = 0xAD0000, face = { middle = [1165, 258], tall = 276 }, name = { en = "Proto", ja = "ブルース", zh-Hans = "布鲁斯", zh-Hant = "布魯斯" } }
@@ -48,7 +47,7 @@ tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [800, 324], t
 knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1358, 234], tall = 322, ground = 0xEF5A73, face = { middle = [1358, 205], tall = 204 } }
 toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1218, 301], tall = 472, ground = 0xC6ADCE, face = { middle = [1218, 259], tall = 298 } }
 
-# A party's navis, whole, as the result of its match shows them together: each one's own head, its middle and how tall.
+# The navis whole, as the battle's banners and a match's result show them: each one's own head, its middle and how tall.
 [party]
 megaman = { picture = { set = "bn5", number = 59 }, head = { middle = [960, 200], tall = 175 } }
 protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 } }
@@ -63,7 +62,6 @@ shadowman = { picture = { set = "bn5", number = 130 }, head = { middle = [900, 1
 tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 }, solid = true }
 numberman = { picture = { set = "bn5", number = 136 }, head = { middle = [895, 180], tall = 200 } }
 toadman = { picture = { set = "bn5", number = 137 }, head = { middle = [950, 310], tall = 235 }, white = [[854, 331], [1008, 358]] }
-dark_megaman = { picture = { set = "bn4", number = 62 }, head = { middle = [940, 305], tall = 126 }, smoke = true }
 
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.

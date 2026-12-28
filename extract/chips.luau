@@ -5,6 +5,7 @@
 local place = require("@exelib/extract/place")
 local hud = require("./hud")
 local versions = require("./versions")
+local redrawn = require("./redrawn")
 
 local chips = {}
 
@@ -65,9 +66,10 @@ function chips.art(set: Set, names: AssetNames): { ChipArt }
     for _, id in ids(names) do
         local own = versions.chip_version(id)
         local picture = media(versions.rom(set, own or versions.own_chip_version(id)), id)
-        local art: ChipArt = { key = key(names, id), picture = picture, version = own }
-        table.insert(out, art)
+        local chip: ChipArt = { key = key(names, id), picture = picture, version = own }
+        table.insert(out, chip)
     end
+    redrawn(out)
     return out
 end
 

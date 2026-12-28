@@ -7,43 +7,45 @@
 # paper it is on, and drawn on stripes of `ground` (the color behind its face in the emotion window): `middle` is the pixel at the place's middle, and `tall` how many
 # are as tall as the place. Its glow, smoke or water lets the stripes through; a `solid` one has none, but light parts
 # that would. `face` is the closer part shown where only a small face goes, its head's middle and how many pixels are as
-# tall as that. All of a kind are as tall, so that none is made larger than the others: a figure 320, a face 200. A figure
-# in dark `smoke` has all of that let the stripes through.
+# tall as that.
+# Every head is as large in its place: a face is 1.45 times as tall as the helmet and a figure 2.3 times, but no less than
+# 150 and 240, past which the picture shows how coarse it is. A figure in dark `smoke` has all of that let the stripes
+# through.
 # `name` is what a list headed Crosses or Souls calls it. A button of the custom screen
 # (`buttons`) has a picture by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
 
 [navis]
 megaman = { picture = { set = "trophies", number = 6 }, box = [66, 80, 446, 446], focus = 0.12 }
-dark_megaman = { picture = { set = "bn4", number = 62 }, middle = [946, 332], tall = 320, ground = 0x6B39B5, smoke = true }
+dark_megaman = { picture = { set = "bn4", number = 62 }, middle = [940, 331], tall = 290, ground = 0x6B39B5, smoke = true }
 
 [forms]
-proto_soul = { picture = { set = "bn5", number = 60 }, middle = [1178, 306], tall = 320, ground = 0xAD0000, face = { middle = [1165, 240], tall = 200 }, name = { en = "Proto", ja = "ブルース", zh-Hans = "布鲁斯", zh-Hant = "布魯斯" } }
-gyro_soul = { picture = { set = "bn5", number = 66 }, middle = [952, 327], tall = 320, ground = 0xADEFFF, face = { middle = [935, 305], tall = 200 }, name = { en = "Gyro", ja = "ジャイロ", zh-Hans = "旋翼", zh-Hant = "旋翼" } }
-search_soul = { picture = { set = "bn5", number = 74 }, middle = [1126, 263], tall = 320, ground = 0xDEAD00, face = { middle = [1125, 238], tall = 200 }, name = { en = "Search", ja = "サーチ", zh-Hans = "侦察", zh-Hant = "偵察" } }
-napalm_soul = { picture = { set = "bn5", number = 70 }, middle = [956, 332], tall = 320, ground = 0xB5AD7B, face = { middle = [958, 320], tall = 200 }, name = { en = "Napalm", ja = "ナパーム", zh-Hans = "烧夷弹", zh-Hant = "燒夷彈" } }
-magnet_soul = { picture = { set = "bn5", number = 62 }, middle = [889, 291], tall = 320, ground = 0xCEB59C, face = { middle = [885, 250], tall = 200 }, name = { en = "Magnet", ja = "マグネット", zh-Hans = "磁铁", zh-Hant = "磁鐵" } }
-meddy_soul = { picture = { set = "bn5", number = 76 }, middle = [989, 261], tall = 320, ground = 0xFFF7BD, face = { middle = [985, 262], tall = 200 }, name = { en = "Meddy", ja = "メディ", zh-Hans = "梅蒂", zh-Hant = "梅蒂" } }
-colonel_soul = { picture = { set = "bn5", number = 80 }, middle = [1173, 221], tall = 320, ground = 0xFFD629, face = { middle = [1250, 200], tall = 200 }, name = { en = "Colonel", ja = "カーネル", zh-Hans = "卡尼尔", zh-Hant = "卡尼爾" } }
-shadow_soul = { picture = { set = "bn5", number = 87 }, middle = [1287, 290], tall = 320, ground = 0xF7C69C, face = { middle = [1330, 310], tall = 200 }, name = { en = "Shadow", ja = "シャドー", zh-Hans = "阴影", zh-Hant = "陰影" } }
-number_soul = { picture = { set = "bn5", number = 95 }, middle = [996, 269], tall = 320, ground = 0xA5E742, face = { middle = [985, 250], tall = 200 }, name = { en = "Number", ja = "ナンバー", zh-Hans = "数字", zh-Hant = "數字" } }
-tomahawk_soul = { picture = { set = "bn5", number = 91 }, middle = [1083, 310], tall = 320, ground = 0x8CB5E7, face = { middle = [1115, 300], tall = 200 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
-knight_soul = { picture = { set = "bn5", number = 84 }, middle = [603, 208], tall = 320, ground = 0x7373CE, face = { middle = [560, 190], tall = 200 }, name = { en = "Knight", ja = "ナイト", zh-Hans = "骑士", zh-Hant = "騎士" } }
-toad_soul = { picture = { set = "bn5", number = 97 }, middle = [754, 268], tall = 320, ground = 0xC6FF7B, face = { middle = [690, 255], tall = 200 }, name = { en = "Toad", ja = "トード", zh-Hans = "青蛙", zh-Hant = "青蛙" } }
+proto_soul = { picture = { set = "bn5", number = 60 }, middle = [1165, 297], tall = 436, ground = 0xAD0000, face = { middle = [1165, 258], tall = 276 }, name = { en = "Proto", ja = "ブルース", zh-Hans = "布鲁斯", zh-Hant = "布魯斯" } }
+gyro_soul = { picture = { set = "bn5", number = 66 }, middle = [931, 339], tall = 326, ground = 0xADEFFF, face = { middle = [931, 310], tall = 206 }, name = { en = "Gyro", ja = "ジャイロ", zh-Hans = "旋翼", zh-Hant = "旋翼" } }
+search_soul = { picture = { set = "bn5", number = 74 }, middle = [1120, 269], tall = 344, ground = 0xDEAD00, face = { middle = [1120, 238], tall = 218 }, name = { en = "Search", ja = "サーチ", zh-Hans = "侦察", zh-Hant = "偵察" } }
+napalm_soul = { picture = { set = "bn5", number = 70 }, middle = [954, 347], tall = 272, ground = 0xB5AD7B, face = { middle = [954, 323], tall = 172 }, name = { en = "Napalm", ja = "ナパーム", zh-Hans = "烧夷弹", zh-Hant = "燒夷彈" } }
+magnet_soul = { picture = { set = "bn5", number = 62 }, middle = [875, 287], tall = 380, ground = 0xCEB59C, face = { middle = [875, 253], tall = 240 }, name = { en = "Magnet", ja = "マグネット", zh-Hans = "磁铁", zh-Hant = "磁鐵" } }
+meddy_soul = { picture = { set = "bn5", number = 76 }, middle = [997, 288], tall = 350, ground = 0xFFF7BD, face = { middle = [997, 256], tall = 220 }, name = { en = "Meddy", ja = "メディ", zh-Hans = "梅蒂", zh-Hant = "梅蒂" } }
+colonel_soul = { picture = { set = "bn5", number = 80 }, middle = [1255, 239], tall = 380, ground = 0xFFD629, face = { middle = [1255, 205], tall = 240 }, name = { en = "Colonel", ja = "カーネル", zh-Hans = "卡尼尔", zh-Hant = "卡尼爾" } }
+shadow_soul = { picture = { set = "bn5", number = 87 }, middle = [1341, 352], tall = 552, ground = 0xF7C69C, face = { middle = [1341, 302], tall = 348 }, name = { en = "Shadow", ja = "シャドー", zh-Hans = "阴影", zh-Hant = "陰影" } }
+number_soul = { picture = { set = "bn5", number = 95 }, middle = [982, 278], tall = 336, ground = 0xA5E742, face = { middle = [982, 248], tall = 212 }, name = { en = "Number", ja = "ナンバー", zh-Hans = "数字", zh-Hant = "數字" } }
+tomahawk_soul = { picture = { set = "bn5", number = 91 }, middle = [1120, 324], tall = 272, ground = 0x8CB5E7, face = { middle = [1120, 300], tall = 172 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
+knight_soul = { picture = { set = "bn5", number = 84 }, middle = [562, 234], tall = 322, ground = 0x7373CE, face = { middle = [562, 205], tall = 204 }, name = { en = "Knight", ja = "ナイト", zh-Hans = "骑士", zh-Hant = "騎士" } }
+toad_soul = { picture = { set = "bn5", number = 97 }, middle = [702, 301], tall = 472, ground = 0xC6FF7B, face = { middle = [702, 259], tall = 298 }, name = { en = "Toad", ja = "トード", zh-Hans = "青蛙", zh-Hant = "青蛙" } }
 
 [alternates]
 # (Chaos Unison: each of these faces the other way.)
-proto_soul = { picture = { set = "bn5", number = 61 }, middle = [742, 306], tall = 320, ground = 0x312194, face = { middle = [755, 240], tall = 200 } }
-gyro_soul = { picture = { set = "bn5", number = 67 }, middle = [968, 327], tall = 320, ground = 0xBD94CE, face = { middle = [985, 305], tall = 200 } }
-search_soul = { picture = { set = "bn5", number = 75 }, middle = [794, 263], tall = 320, ground = 0x8C5AA5, face = { middle = [795, 238], tall = 200 } }
-napalm_soul = { picture = { set = "bn5", number = 71 }, middle = [964, 332], tall = 320, ground = 0xA5B5DE, face = { middle = [962, 320], tall = 200 } }
-magnet_soul = { picture = { set = "bn5", number = 63 }, middle = [1031, 291], tall = 320, ground = 0xCEB59C, face = { middle = [1035, 250], tall = 200 } }
-meddy_soul = { picture = { set = "bn5", number = 77 }, middle = [931, 261], tall = 320, ground = 0x73D6E7, face = { middle = [935, 262], tall = 200 } }
-colonel_soul = { picture = { set = "bn5", number = 81 }, middle = [747, 221], tall = 320, ground = 0xC6C6D6, face = { middle = [670, 200], tall = 200 } }
-shadow_soul = { picture = { set = "bn5", number = 88 }, middle = [633, 290], tall = 320, ground = 0xFFD69C, face = { middle = [590, 310], tall = 200 } }
-number_soul = { picture = { set = "bn5", number = 96 }, middle = [924, 269], tall = 320, ground = 0xEFBDFF, face = { middle = [935, 250], tall = 200 } }
-tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [837, 310], tall = 320, ground = 0xEF9CCE, face = { middle = [805, 300], tall = 200 } }
-knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1317, 208], tall = 320, ground = 0xEF5A73, face = { middle = [1360, 190], tall = 200 } }
-toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1166, 268], tall = 320, ground = 0xC6ADCE, face = { middle = [1230, 255], tall = 200 } }
+proto_soul = { picture = { set = "bn5", number = 61 }, middle = [755, 297], tall = 436, ground = 0x312194, face = { middle = [755, 258], tall = 276 } }
+gyro_soul = { picture = { set = "bn5", number = 67 }, middle = [989, 339], tall = 326, ground = 0xBD94CE, face = { middle = [989, 310], tall = 206 } }
+search_soul = { picture = { set = "bn5", number = 75 }, middle = [800, 269], tall = 344, ground = 0x8C5AA5, face = { middle = [800, 238], tall = 218 } }
+napalm_soul = { picture = { set = "bn5", number = 71 }, middle = [966, 347], tall = 272, ground = 0xA5B5DE, face = { middle = [966, 323], tall = 172 } }
+magnet_soul = { picture = { set = "bn5", number = 63 }, middle = [1045, 287], tall = 380, ground = 0xCEB59C, face = { middle = [1045, 253], tall = 240 } }
+meddy_soul = { picture = { set = "bn5", number = 77 }, middle = [923, 288], tall = 350, ground = 0x73D6E7, face = { middle = [923, 256], tall = 220 } }
+colonel_soul = { picture = { set = "bn5", number = 81 }, middle = [665, 239], tall = 380, ground = 0xC6C6D6, face = { middle = [665, 205], tall = 240 } }
+shadow_soul = { picture = { set = "bn5", number = 88 }, middle = [579, 352], tall = 552, ground = 0xFFD69C, face = { middle = [579, 302], tall = 348 } }
+number_soul = { picture = { set = "bn5", number = 96 }, middle = [938, 278], tall = 336, ground = 0xEFBDFF, face = { middle = [938, 248], tall = 212 } }
+tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [800, 324], tall = 272, ground = 0xEF9CCE, face = { middle = [800, 300], tall = 172 } }
+knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1358, 234], tall = 322, ground = 0xEF5A73, face = { middle = [1358, 205], tall = 204 } }
+toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1218, 301], tall = 472, ground = 0xC6ADCE, face = { middle = [1218, 259], tall = 298 } }
 
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.

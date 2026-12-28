@@ -50,9 +50,14 @@ sample_85 = { program = 80 }
 
 # The title screen's.
 [songs.1]
-levels = { t0v5 = 107, t0v6 = 92, t0v20 = 103, t0v22 = 89, t1v2 = 118, t1v4 = 102, t2v5 = 105, t2v22 = 97, t2v23 = 111, t2v28 = 118, t2v36 = 81, t2v43 = 87, t2v44 = 127, t3v3 = 97, t3v17 = 105, t3v49 = 106, t5v1 = 66, t5v26 = 65, drums = 89 }
-parts.t5 = { program = 71, shift = -12 }
+levels = { t0v5 = 107, t0v6 = 92, t0v20 = 103, t0v22 = 89, t1v2 = 118, t1v4 = 127, t2v5 = 105, t2v22 = 97, t2v23 = 111, t2v28 = 118, t2v36 = 81, t2v43 = 87, t2v44 = 110, t3v3 = 97, t3v17 = 105, t3v49 = 106, t5v1 = 55, t5v26 = 50, drums = 89 }
+parts.t5v1 = { program = 10 }
+parts.t1v4 = { program = 71, shift = -12, role = "lead", join = true, echoes = "held" }
+parts.t2v44 = { program = 71, shift = -17 }
 parts.t3 = { program = 65, role = "bass" }
+slides.t1v4 = [131, 191, 227, 515, 611]
+# The melody's second half.
+later.t1v4 = { from = 1050, instrument = { program = 74, shift = -24, role = "lead", echoes = "quiet" }, level = 97 }
 
 # Virus battle.
 [songs.21]

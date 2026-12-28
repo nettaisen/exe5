@@ -1,5 +1,5 @@
 --!strict
--- Which picture of the Legacy Collection's chip gallery is each chip's (@exelib/extract/redrawn).
+-- Which of the Legacy Collection's own pictures is whose (@exelib/extract/redrawn).
 
 local redrawn = require("@exelib/extract/redrawn")
 
@@ -29,6 +29,26 @@ local function gallery(key: string, place: number): Art?
     return if place > 0 then art.gallery(CHIPS.exe5, place) else nil
 end
 
-return function(chips: { ChipArt })
+-- The sets the patch cards were sold in.
+local CARDS = {
+    { first = 1, small = 0xF87F_4ED7, large = 0x0C0F_DCB9 },
+    { first = 51, small = 0xC1F2_7212, large = 0x3582_E07C },
+    { first = 101, small = 0x2983_EE85, large = 0x837D_D248 },
+}
+
+local pictures = {}
+
+-- Give the chips their pictures redrawn.
+function pictures.chips(chips: { ChipArt })
     redrawn.fill(chips, gallery, LIKE)
 end
+
+-- The collection's pictures of the rest.
+function pictures.collection(): CollectionPictures
+    return {
+        patch_cards = redrawn.patch_cards(CARDS),
+        illustrations = redrawn.ILLUSTRATIONS,
+    }
+end
+
+return pictures

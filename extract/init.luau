@@ -18,6 +18,7 @@ local custom = require("@self/custom")
 local lettering = require("@self/lettering")
 local sprites = require("@self/sprites")
 local stage = require("@self/stage")
+local redrawn = require("@self/redrawn")
 
 local recipe: Recipe = {
     -- Every ROM of a complete Legacy Collection, each required, in the order its places read an address by (a
@@ -40,6 +41,7 @@ local recipe: Recipe = {
                 backgrounds = backgrounds,
                 hud = h,
                 custom = c,
+                collection = redrawn.collection(),
             },
             -- The Team ProtoMan US ROM's sound bank (EXE5's hit, song 0x6D, is louder in the Japanese ROMs, volume 127
             -- for 112), with the songs Team Colonel's plays otherwise as its own.

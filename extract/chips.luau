@@ -69,7 +69,7 @@ function chips.art(set: Set, names: AssetNames): { ChipArt }
         local chip: ChipArt = { key = key(names, id), picture = picture, version = own }
         table.insert(out, chip)
     end
-    redrawn(out)
+    redrawn.chips(out)
     return out
 end
 

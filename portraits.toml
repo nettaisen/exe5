@@ -30,18 +30,18 @@ toad_soul = { picture = { set = "bn5", number = 97 }, middle = [754, 268], tall 
 
 [alternates]
 # (Chaos Unison: each of these faces the other way.)
-proto_soul = { picture = { set = "bn5", number = 61 }, middle = [742, 306], tall = 350, ground = 0x312194 }
-gyro_soul = { picture = { set = "bn5", number = 67 }, middle = [968, 327], tall = 243, ground = 0xBD94CE }
-search_soul = { picture = { set = "bn5", number = 75 }, middle = [794, 263], tall = 257, ground = 0x8C5AA5 }
-napalm_soul = { picture = { set = "bn5", number = 71 }, middle = [964, 332], tall = 256, ground = 0xA5B5DE }
-magnet_soul = { picture = { set = "bn5", number = 63 }, middle = [1031, 291], tall = 266, ground = 0xCEB59C }
-meddy_soul = { picture = { set = "bn5", number = 77 }, middle = [931, 261], tall = 207, ground = 0x73D6E7 }
-colonel_soul = { picture = { set = "bn5", number = 81 }, middle = [747, 221], tall = 301, ground = 0xC6C6D6 }
-shadow_soul = { picture = { set = "bn5", number = 88 }, middle = [633, 290], tall = 290, ground = 0xFFD69C }
-number_soul = { picture = { set = "bn5", number = 96 }, middle = [924, 269], tall = 231, ground = 0xEFBDFF }
-tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [837, 310], tall = 206, ground = 0xEF9CCE }
-knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1317, 208], tall = 244, ground = 0xEF5A73 }
-toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1166, 268], tall = 293, ground = 0xC6ADCE }
+proto_soul = { picture = { set = "bn5", number = 61 }, middle = [742, 306], tall = 350, ground = 0x312194, face = { middle = [755, 240], tall = 230 } }
+gyro_soul = { picture = { set = "bn5", number = 67 }, middle = [968, 327], tall = 243, ground = 0xBD94CE, face = { middle = [985, 305], tall = 145 } }
+search_soul = { picture = { set = "bn5", number = 75 }, middle = [794, 263], tall = 257, ground = 0x8C5AA5, face = { middle = [795, 238], tall = 170 } }
+napalm_soul = { picture = { set = "bn5", number = 71 }, middle = [964, 332], tall = 256, ground = 0xA5B5DE, face = { middle = [962, 320], tall = 125 } }
+magnet_soul = { picture = { set = "bn5", number = 63 }, middle = [1031, 291], tall = 266, ground = 0xCEB59C, face = { middle = [1035, 250], tall = 170 } }
+meddy_soul = { picture = { set = "bn5", number = 77 }, middle = [931, 261], tall = 207, ground = 0x73D6E7, face = { middle = [935, 262], tall = 170 } }
+colonel_soul = { picture = { set = "bn5", number = 81 }, middle = [747, 221], tall = 301, ground = 0xC6C6D6, face = { middle = [670, 200], tall = 185 } }
+shadow_soul = { picture = { set = "bn5", number = 88 }, middle = [633, 290], tall = 290, ground = 0xFFD69C, face = { middle = [590, 310], tall = 240 } }
+number_soul = { picture = { set = "bn5", number = 96 }, middle = [924, 269], tall = 231, ground = 0xEFBDFF, face = { middle = [935, 250], tall = 155 } }
+tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [837, 310], tall = 206, ground = 0xEF9CCE, face = { middle = [805, 300], tall = 130 } }
+knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1317, 208], tall = 244, ground = 0xEF5A73, face = { middle = [1360, 190], tall = 190 } }
+toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1166, 268], tall = 293, ground = 0xC6ADCE, face = { middle = [1230, 255], tall = 205 } }
 
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.

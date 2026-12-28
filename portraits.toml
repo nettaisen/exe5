@@ -11,6 +11,7 @@
 # Every head is as large in its place: a face is 1.45 times as tall as the helmet and a figure 2.3 times, but no less than
 # 150 and 240, past which the picture shows how coarse it is. A figure in dark `smoke` has all of that let the stripes
 # through.
+# `white` is a pixel in each white part of a figure's own that has lines all about it, and so looks like its paper.
 # `name` is what a list headed Crosses or Souls calls it. A button of the custom screen
 # (`buttons`) has a picture by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
 
@@ -28,7 +29,7 @@ meddy_soul = { picture = { set = "bn5", number = 76 }, middle = [997, 288], tall
 colonel_soul = { picture = { set = "bn5", number = 80 }, middle = [1255, 239], tall = 380, ground = 0xFFD629, face = { middle = [1255, 205], tall = 240 }, name = { en = "Colonel", ja = "カーネル", zh-Hans = "卡尼尔", zh-Hant = "卡尼爾" } }
 shadow_soul = { picture = { set = "bn5", number = 87 }, middle = [1341, 352], tall = 552, ground = 0xF7C69C, face = { middle = [1341, 302], tall = 348 }, name = { en = "Shadow", ja = "シャドー", zh-Hans = "阴影", zh-Hant = "陰影" } }
 number_soul = { picture = { set = "bn5", number = 95 }, middle = [982, 278], tall = 336, ground = 0xA5E742, face = { middle = [982, 248], tall = 212 }, name = { en = "Number", ja = "ナンバー", zh-Hans = "数字", zh-Hant = "數字" } }
-tomahawk_soul = { picture = { set = "bn5", number = 91 }, middle = [1120, 324], tall = 272, ground = 0x8CB5E7, face = { middle = [1120, 300], tall = 172 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
+tomahawk_soul = { picture = { set = "bn5", number = 91 }, middle = [1120, 324], tall = 272, ground = 0x8CB5E7, solid = true, face = { middle = [1120, 300], tall = 172 }, name = { en = "Tomahawk", ja = "トマホーク", zh-Hans = "战斧", zh-Hant = "戰斧" } }
 knight_soul = { picture = { set = "bn5", number = 84 }, middle = [562, 234], tall = 322, ground = 0x7373CE, face = { middle = [562, 205], tall = 204 }, name = { en = "Knight", ja = "ナイト", zh-Hans = "骑士", zh-Hant = "騎士" } }
 toad_soul = { picture = { set = "bn5", number = 97 }, middle = [702, 301], tall = 472, ground = 0xC6FF7B, face = { middle = [702, 259], tall = 298 }, name = { en = "Toad", ja = "トード", zh-Hans = "青蛙", zh-Hant = "青蛙" } }
 
@@ -43,7 +44,7 @@ meddy_soul = { picture = { set = "bn5", number = 77 }, middle = [923, 288], tall
 colonel_soul = { picture = { set = "bn5", number = 81 }, middle = [665, 239], tall = 380, ground = 0xC6C6D6, face = { middle = [665, 205], tall = 240 } }
 shadow_soul = { picture = { set = "bn5", number = 88 }, middle = [579, 352], tall = 552, ground = 0xFFD69C, face = { middle = [579, 302], tall = 348 } }
 number_soul = { picture = { set = "bn5", number = 96 }, middle = [938, 278], tall = 336, ground = 0xEFBDFF, face = { middle = [938, 248], tall = 212 } }
-tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [800, 324], tall = 272, ground = 0xEF9CCE, face = { middle = [800, 300], tall = 172 } }
+tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [800, 324], tall = 272, ground = 0xEF9CCE, solid = true, face = { middle = [800, 300], tall = 172 } }
 knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1358, 234], tall = 322, ground = 0xEF5A73, face = { middle = [1358, 205], tall = 204 } }
 toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1218, 301], tall = 472, ground = 0xC6ADCE, face = { middle = [1218, 259], tall = 298 } }
 
@@ -58,10 +59,10 @@ searchman = { picture = { set = "bn5", number = 116 }, head = { middle = [1053, 
 meddy = { picture = { set = "bn5", number = 117 }, head = { middle = [925, 200], tall = 195 } }
 colonel = { picture = { set = "bn5", number = 122 }, head = { middle = [980, 310], tall = 165 } }
 knightman = { picture = { set = "bn5", number = 129 }, head = { middle = [1060, 260], tall = 170 } }
-shadowman = { picture = { set = "bn5", number = 130 }, head = { middle = [900, 157], tall = 125 } }
-tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 } }
+shadowman = { picture = { set = "bn5", number = 130 }, head = { middle = [900, 157], tall = 125 }, white = [[998, 177]] }
+tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 }, solid = true }
 numberman = { picture = { set = "bn5", number = 136 }, head = { middle = [895, 180], tall = 200 } }
-toadman = { picture = { set = "bn5", number = 137 }, head = { middle = [950, 310], tall = 235 } }
+toadman = { picture = { set = "bn5", number = 137 }, head = { middle = [950, 310], tall = 235 }, white = [[854, 331], [1008, 358]] }
 dark_megaman = { picture = { set = "bn4", number = 62 }, head = { middle = [940, 305], tall = 126 }, smoke = true }
 
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a

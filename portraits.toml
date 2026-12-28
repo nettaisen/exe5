@@ -42,3 +42,86 @@ number_soul = { picture = { set = "bn5", number = 96 }, middle = [924, 269], tal
 tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [837, 310], tall = 206, ground = 0x5A78B4 }
 knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1317, 208], tall = 244, ground = 0x4678A0 }
 toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1166, 268], tall = 293, ground = 0xB4823C }
+
+# How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
+# third as high; 0.35 for a chip not here.
+[dimming]
+anti_damage = 0.15
+anti_elec = 0.1
+anti_fire = 0.15
+anti_navi = 0.0
+anti_water = 0.5
+anti_wood = 0.0
+blinder = 0.2
+blizzardman = 0.3
+blizzardman_ds = 0.3
+blizzardman_sp = 0.3
+bug_curse = 0.05
+chaos_lord = 0.2
+cloudman = 0.15
+cloudman_ds = 0.15
+cloudman_sp = 0.15
+colonel = 0.45
+colonel_ds = 0.45
+colonel_sp = 0.45
+dark_invisible = 0.1
+dark_sonic = 0.15
+death_phoenix = 0.1
+discord = 0.15
+fanfare = 0.15
+geddon_1 = 0.0
+geddon_2 = 0.3
+geddon_3 = 0.0
+gridman = 0.15
+gridman_ds = 0.15
+gridman_sp = 0.15
+gyroman = 0.3
+gyroman_ds = 0.3
+gyroman_sp = 0.3
+holy_dream = 0.45
+invisible = 0.1
+jealousy = 0.3
+knightman = 0.05
+knightman_ds = 0.05
+knightman_sp = 0.05
+larkman = 0.3
+larkman_ds = 0.3
+larkman_sp = 0.3
+life_synchro = 0.4
+magnetman = 0.3
+magnetman_ds = 0.3
+magnetman_sp = 0.3
+meddy = 0.3
+meddy_ds = 0.3
+meddy_sp = 0.3
+metal_gel = 0.5
+mine = 0.15
+napalmman = 0.1
+napalmman_ds = 0.1
+napalmman_sp = 0.1
+north_wind = 0.15
+number_trap = 0.7
+numberman = 0.7
+numberman_ds = 0.7
+numberman_sp = 0.7
+otenko = 0.25
+phoenix = 0.3
+rainy_day = 0.85
+roll = 0.15
+roll_ds = 0.15
+roll_sp = 0.15
+searchman = 0.3
+searchman_ds = 0.3
+searchman_sp = 0.3
+shadowman = 0.1
+shadowman_ds = 0.1
+shadowman_sp = 0.1
+silence = 0.15
+snake = 0.75
+timpani = 0.15
+toadman = 0.3
+toadman_ds = 0.3
+toadman_sp = 0.3
+tomahawkman = 0.3
+tomahawkman_ds = 0.3
+tomahawkman_sp = 0.3

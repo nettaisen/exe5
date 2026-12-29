@@ -8,6 +8,8 @@
 # are as tall as the place. Its glow, smoke or water lets the stripes through; a `solid` one has none, but light parts
 # that would. `face` is the closer part shown where only a small face goes, its head's middle and how many pixels are as
 # tall as that.
+# A navi has one picture for every place: `head` is its head's middle and height as it is, and each place shows as much about it as
+# it has room for (on `ground`, the color behind its face in the emotion window, where the place has no color of its own).
 # Every head is as large in its place: a face is 1.45 times as tall as the helmet and a figure 2.3 times, but no less than
 # 150 and 240, past which the picture shows how coarse it is. A figure in dark `smoke` has all of that let the stripes
 # through.
@@ -16,9 +18,21 @@
 # (`buttons`) has a picture by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
 
 [navis]
-megaman = { picture = { set = "trophies", number = 6 }, box = [66, 80, 446, 446], focus = 0.12 }
+megaman = { picture = { set = "bn4", number = 58 }, head = { middle = [917, 167], tall = 170 }, ground = 0x63BDFF }
+protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 }, ground = 0x7B63D6 }
+magnetman = { picture = { set = "bn5", number = 108 }, head = { middle = [1010, 317], tall = 175 }, ground = 0x6BC673 }
+gyroman = { picture = { set = "bn5", number = 111 }, head = { middle = [1038, 360], tall = 115 }, ground = 0x8CD6D6 }
+napalmman = { picture = { set = "bn5", number = 115 }, head = { middle = [914, 180], tall = 170 }, ground = 0x212121 }
+searchman = { picture = { set = "bn5", number = 116 }, head = { middle = [1053, 256], tall = 145 }, ground = 0x527B8C }
+meddy = { picture = { set = "bn5", number = 117 }, head = { middle = [925, 200], tall = 195 }, ground = 0xD6FFA5 }
+colonel = { picture = { set = "bn5", number = 122 }, head = { middle = [980, 310], tall = 165 }, ground = 0x427BB5 }
+knightman = { picture = { set = "bn5", number = 129 }, head = { middle = [1060, 260], tall = 170 }, ground = 0xD6CE21 }
+shadowman = { picture = { set = "bn5", number = 130 }, head = { middle = [900, 157], tall = 125 }, ground = 0xBDB5BD, white = [[998, 177]] }
+tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 }, ground = 0xBDE7BD, solid = true }
+numberman = { picture = { set = "bn5", number = 136 }, head = { middle = [895, 180], tall = 200 }, ground = 0xA5638C }
+toadman = { picture = { set = "bn5", number = 137 }, head = { middle = [950, 310], tall = 235 }, ground = 0xD6E75A, white = [[854, 331], [1008, 358]] }
 # (Not a navi of the content: MegaMan where he starts dark. EXE4's picture, as EXE5 has none.)
-dark_megaman = { picture = { set = "bn4", number = 62 }, middle = [940, 331], tall = 290, ground = 0x6B39B5, smoke = true }
+dark_megaman = { picture = { set = "bn4", number = 62 }, head = { middle = [940, 305], tall = 126 }, ground = 0x6B39B5, smoke = true }
 
 [forms]
 proto_soul = { picture = { set = "bn5", number = 60 }, middle = [1165, 297], tall = 436, ground = 0xAD0000, face = { middle = [1165, 258], tall = 276 }, name = { en = "Proto", ja = "ブルース", zh-Hans = "布鲁斯", zh-Hant = "布魯斯" } }
@@ -50,22 +64,6 @@ knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1358, 234], ta
 toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1218, 301], tall = 472, ground = 0xC6ADCE, face = { middle = [1218, 259], tall = 298 } }
 
 # The navis whole, as the battle's banners and a match's result show them: each one's own head, its middle and how tall.
-[party]
-megaman = { picture = { set = "bn5", number = 59 }, head = { middle = [960, 200], tall = 175 } }
-dark_megaman = { picture = { set = "bn4", number = 62 }, head = { middle = [940, 305], tall = 126 }, smoke = true }
-protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 } }
-magnetman = { picture = { set = "bn5", number = 108 }, head = { middle = [1010, 317], tall = 175 } }
-gyroman = { picture = { set = "bn5", number = 111 }, head = { middle = [1038, 360], tall = 115 } }
-napalmman = { picture = { set = "bn5", number = 115 }, head = { middle = [914, 180], tall = 170 } }
-searchman = { picture = { set = "bn5", number = 116 }, head = { middle = [1053, 256], tall = 145 } }
-meddy = { picture = { set = "bn5", number = 117 }, head = { middle = [925, 200], tall = 195 } }
-colonel = { picture = { set = "bn5", number = 122 }, head = { middle = [980, 310], tall = 165 } }
-knightman = { picture = { set = "bn5", number = 129 }, head = { middle = [1060, 260], tall = 170 } }
-shadowman = { picture = { set = "bn5", number = 130 }, head = { middle = [900, 157], tall = 125 }, white = [[998, 177]] }
-tomahawkman = { picture = { set = "bn5", number = 131 }, head = { middle = [980, 432], tall = 135 }, solid = true }
-numberman = { picture = { set = "bn5", number = 136 }, head = { middle = [895, 180], tall = 200 } }
-toadman = { picture = { set = "bn5", number = 137 }, head = { middle = [950, 310], tall = 235 }, white = [[854, 331], [1008, 358]] }
-
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.
 [dimming]

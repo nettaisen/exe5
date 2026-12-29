@@ -55,6 +55,8 @@ parts.t5v1 = { program = 10 }
 parts.t1v4 = { program = 71, shift = -12, role = "lead", join = true, held = true }
 parts.t2v44 = { program = 71, shift = -17 }
 parts.t3 = { program = 65, role = "bass" }
+# From the loop on, the melody is on a harder lead, its repeats struck.
+looped.t1v4 = { instrument = { program = 74, shift = -24, role = "lead" }, level = 97 }
 
 # Virus battle.
 [songs.21]

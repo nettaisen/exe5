@@ -55,9 +55,6 @@ parts.t5v1 = { program = 10 }
 parts.t1v4 = { program = 71, shift = -12, role = "lead", join = true, held = true }
 parts.t2v44 = { program = 71, shift = -17 }
 parts.t3 = { program = 65, role = "bass" }
-slides.t1v4 = [131, 191, 227, 515, 611]
-# The melody's second half.
-later.t1v4 = { from = 1050, instrument = { program = 74, shift = -24, role = "lead" }, level = 97 }
 
 # Virus battle.
 [songs.21]

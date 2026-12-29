@@ -17,6 +17,7 @@
 # `name` is what a list headed Crosses or Souls calls it. A button of the custom screen
 # (`buttons`) has a picture by the version it is drawn for. `alternates` are the forms as Chaos Unison has them.
 
+# The navis whole, as the battle's banners and a match's result show them: each one's own head, its middle and how tall.
 [navis]
 megaman = { picture = { set = "bn4", number = 58 }, head = { middle = [917, 167], tall = 170 }, ground = 0x63BDFF }
 protoman = { picture = { set = "bn5", number = 107 }, head = { middle = [1003, 245], tall = 155 }, ground = 0x7B63D6 }
@@ -63,7 +64,34 @@ tomahawk_soul = { picture = { set = "bn5", number = 92 }, middle = [800, 324], t
 knight_soul = { picture = { set = "bn5", number = 85 }, middle = [1358, 234], tall = 322, ground = 0xEF5A73, face = { middle = [1358, 205], tall = 204 } }
 toad_soul = { picture = { set = "bn5", number = 98 }, middle = [1218, 301], tall = 472, ground = 0xC6ADCE, face = { middle = [1218, 259], tall = 298 } }
 
-# The navis whole, as the battle's banners and a match's result show them: each one's own head, its middle and how tall.
+# What a head on the battle's HP plates has of its own, by navi or form. `eyes` keep their colors in Full Synchro, where
+# the rest is blue: their ovals (the middle, half the width and half the height) on a plate 384 by 204, and the color
+# that tells them from what is about them. `zoom` is for a head small in its helmet.
+[plates]
+megaman = { eyes = { color = "plain_green", at = [[192, 88, 72, 24]] } }
+colonel_soul = { eyes = { color = "green", at = [[194, 101, 9, 11], [226, 123, 5, 7]] } }
+gyro_soul = { eyes = { color = "green", at = [[213, 99, 9, 12], [178, 114, 8, 4]] } }
+magnet_soul = { eyes = { color = "green", at = [[221, 115, 7, 9], [181, 132, 8, 4]] } }
+meddy_soul = { eyes = { color = "any", at = [[196, 86, 8, 11], [216, 127, 3, 7]] } }
+napalm_soul = { eyes = { color = "green", at = [[174, 113, 10, 14], [222, 129, 10, 9]] } }
+proto_soul = { eyes = { color = "any", at = [[190, 104, 8, 12]] } }
+search_soul = { eyes = { color = "any", at = [[168, 85, 8, 13], [138, 113, 4, 6]] } }
+shadow_soul = { eyes = { color = "green", at = [[187, 114, 7, 11]] } }
+toad_soul = { eyes = { color = "green", at = [[183, 122, 10, 8], [231, 94, 9, 12]] } }
+tomahawk_soul = { eyes = { color = "green", at = [[187, 110, 9, 10], [228, 127, 8, 6]] } }
+colonel = { zoom = 1.3, eyes = { color = "green", at = [[175, 99, 6, 6]] } }
+dark_megaman = { eyes = { color = "red", at = [[227, 101, 8, 13]] } }
+gyroman = { eyes = { color = "teal", at = [[182, 98, 12, 8], [211, 107, 10, 7]] } }
+knightman = { eyes = { color = "yellow", at = [[162, 112, 6, 7], [188, 109, 8, 6]] } }
+magnetman = { zoom = 1.3, eyes = { color = "green", at = [[187, 94, 8, 13], [230, 107, 10, 10]] } }
+meddy = { eyes = { color = "any", at = [[168, 117, 7, 8], [206, 123, 6, 7]] } }
+napalmman = { eyes = { color = "green", at = [[239, 122, 6, 9], [206, 131, 7, 6]] } }
+numberman = { eyes = { color = "yellow", at = [[175, 117, 13, 13], [209, 114, 13, 13]] } }
+searchman = { eyes = { color = "red", at = [[180, 86, 7, 5]] } }
+shadowman = { eyes = { color = "green", at = [[203, 96, 7, 9]] } }
+toadman = { eyes = { color = "any", at = [[155, 80, 20, 28], [231, 82, 20, 28]] } }
+tomahawkman = { eyes = { color = "any", at = [[174, 80, 6, 9], [210, 96, 5, 6]] } }
+
 # How far down its picture (0 to 1) the part is that is shown of a chip that dims the battle, a band as wide as the picture and about a
 # third as high; 0.35 for a chip not here.
 [dimming]

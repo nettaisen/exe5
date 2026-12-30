@@ -1,0 +1,22 @@
+--!strict
+-- MegaMan's critical face in the emotion window: EXE5 DS's sixth (its 0x02009DAA), which no GBA ROM holds, so its
+-- picture is here: the 32x16 face, then its 16x16 box, 4 bits a pixel, and its palette.
+
+local PICTURE = [[
+00111111002122330051222200612858007185b5006186bb006155bb005155b5
+111111112343333322222222982222225833bd98b53d7bb5cbdd7dbbbbd5b5bb
+1111111133332322222232232222325222222399852982cbbb85b5ccbbbbcccc
+11111111527687a9b56557a9bc6856a9c85885a9cc8898eecc8598eecc85e9ee
+005155b5008155b800818858008188820091292200f1ffff0021f2ff00111111
+bbbbbbbbbbbbbbbbbbbbbb5bbbbbbbb5b8bbbb7882b5bb852f89b5bb11111111
+bbbbc5ccbbbb5bcc55bbcbcc7cc7c5cc7757cbbc55bbcc95bbbb85a911111111
+cc95eeeebc99eeee5ce9aeaa9baaaaaaa9aaaaaaaaaaaaaaaaaaaaaa11111111
+11111111aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeeaeaaaaeeeeeeee
+11111100aaaa1100aaaa1100aaaa1100aaaa1100aaaa1100aaaa1100eeee1100
+eeaeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1a11111101
+aaaa1100aaaa0100aa1a0000aa0100001a000000010000000000000000000000
+]]
+
+local PALETTE = "000015382a1c6e2814293b393f569f7bb3308e28ff5cff49ff6673385f760610"
+
+return { picture = PICTURE, palette = PALETTE }

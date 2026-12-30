@@ -569,6 +569,7 @@ number_soul_chaos = 0x1e
 tomahawk_soul_chaos = 0x1f
 knight_soul_chaos = 0x20
 toad_soul_chaos = 0x21
+megaman_critical = 0x22  # EXE5 DS's, no GBA ROM's (extract/critical.luau)
 protoman = 0x80
 gyroman = 0x81
 searchman = 0x82

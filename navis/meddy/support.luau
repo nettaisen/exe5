@@ -8,6 +8,7 @@
 local effects = require("../../lib/effects")
 local meddy = require("../meddy").meddy
 local party = require("../../rules/party")
+local worried = require("../../rules/emotion/worried")
 
 local HOLD = 0x32
 local HEAL_SOUND = asset.sound("heal")
@@ -24,7 +25,7 @@ function support.custom_hold(side: number): number?
         return nil
     end
     navi.hp = math.min(navi.hp + navi.max_hp * 5 // 100, navi.max_hp)
-    if battle.emotion(side) == Emotion.worried then
+    if worried(side) then
         battle.set_mood(side, 0x80)
     end
     local o = battle.effect(navi.pos, effects.heal)

@@ -224,7 +224,7 @@ declare Family: {
     wind: Family, ["break"]: Family, null: Family, program_advance: Family, special: Family, recovery: Family,
     invisible: Family,
 }
-declare Emotion: { normal: Emotion, full_synchro: Emotion, angry: Emotion, evil: Emotion, worried: Emotion }
+declare Emotion: { normal: Emotion, full_synchro: Emotion, angry: Emotion, evil: Emotion, critical: Emotion, worried: Emotion }
 declare Version: { protoman: Version, colonel: Version }
 declare Window: { arm_change: Window, capsule: Window, soul_unison: Window }
 declare Button: { arm_change: Button, capsule_1: Button, capsule_2: Button, redeal: Button, soul: Button }

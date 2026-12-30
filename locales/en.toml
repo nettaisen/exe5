@@ -888,6 +888,7 @@ language = "en"
 "full_synchro" = "Full Synchro"
 "angry" = "Angry"
 "worried" = "Worried"
+"critical" = "Critical"
 "evil" = "Evil"
 
 [lettering]

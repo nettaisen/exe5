@@ -128,8 +128,6 @@ local state: StateSchema = {
     double_attack = { spent = schema.bool, partner = schema.u8 } :: StateSchema,
     -- The party battle's (./party): ToadMan's rescue is spent this battle (the DS's party block +0xB).
     rescued = schema.bool,
-    -- EXE5 DS's shout is spent this battle (./shout: its battle flag 0x800 or 0x1000).
-    shouted = schema.bool,
     -- NumberMan's DiceBons is spent this battle (navis/numberman/dice_bonus: the party block's +0x13).
     dice_bonus = schema.bool,
     -- MagnetMan's Mag-Barr is spent this battle (navis/magnetman/support: the DS's battle flag 0x200 or 0x400).
@@ -418,6 +416,7 @@ local rules: Rules = {
             navicust.round_setup(side)
             patch_cards.apply(side)
             light_dark.round_setup(side)
+            shout.round_setup(side)
             -- The party's partners join (./party).
             party.round_setup(side)
             -- The hooks asked each fight tick are called only while something can come of them (rules.listening): the

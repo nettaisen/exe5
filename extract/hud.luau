@@ -16,6 +16,7 @@ local banners = require("@exelib/extract/banners")
 local texts = require("@exelib/extract/texts")
 local glyphs = require("@exelib/extract/glyphs")
 local chatbox = require("@exelib/extract/chatbox")
+local critical = require("./critical")
 
 local at = place.at
 local pointer_in_each = place.pointer_in_each
@@ -186,6 +187,11 @@ local function mugshots(set: Set, h: Hud)
     for picture = 5, 10 do
         push(colonel, picture, picture + DARK_PALETTES)
     end
+    -- MegaMan's critical, EXE5 DS's (./critical).
+    local drawn, inks = bytes.hex(critical.picture), bytes.hex(critical.palette)
+    local entry: { any } = { gba.tiles(drawn, 0, 0x100), gba.palette(inks, 0) }
+    table.insert(faces, entry)
+    table.insert(boxes, gba.tiles(drawn, 0x100, 0x80))
     h.mugshots = faces
     h.mugshot_boxes = boxes
 end

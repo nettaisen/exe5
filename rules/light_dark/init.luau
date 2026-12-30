@@ -46,6 +46,7 @@ local exe5 = require("./api")
 local invalid = require("../chips/invalid").invalid
 local megaman = require("../navis/megaman").megaman
 local party = require("./party")
+local worried = require("./emotion/worried")
 local operation_battle = require("../lib/operation_battle")
 local navi_status = require("@exelib/navi_status")
 
@@ -161,8 +162,7 @@ local DRKRECOV = "dark_recovery"
 -- is among those the screen deals, the one taken trades places with the place after them. (Its other way in, battle
 -- effect 1 with a setting of 0x101 that leaves 2 or 3 over by 6, never holds: 0x101 - 0x101 leaves 0.)
 local function offer_dark_chip(side: number)
-    local emotion = custom.player(side).emotion
-    if emotion ~= Emotion.worried and emotion ~= Emotion.evil then
+    if not worried(side) and custom.player(side).emotion ~= Emotion.evil then
         return
     end
     local navi = battle.player(side)

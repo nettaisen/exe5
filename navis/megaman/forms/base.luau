@@ -32,17 +32,19 @@ local form: FormDef = {
     palette = 0,
     -- MegaMan's faces in the emotion window, by his emotion (0x0801AF64: the table 0x0801AFB4 by EXE5's emotion,
     -- 0x08012740; each brings its box): worried for a mood under 65, the dark face for a mood of 0 (a dark
-    -- MegaMan's); and Hub Style's (NaviStats +0x4C, the navi's `hub_style`: 0x0801AF8E adds 11).
+    -- MegaMan's); EXE5 DS's critical, a sixth (0x02009DAA); and Hub Style's (NaviStats +0x4C, the navi's `hub_style`: 0x0801AF8E adds 11).
     mugshot = {
         normal = asset.mugshot("megaman"),
         angry = asset.mugshot("megaman_angry"),
         worried = asset.mugshot("megaman_worried"),
+        critical = asset.mugshot("megaman_critical"),
         full_synchro = asset.mugshot("megaman_full_synchro"),
         evil = asset.mugshot("megaman_dark"),
         variant = {
             normal = asset.mugshot("megaman_hub"),
             angry = asset.mugshot("megaman_hub_angry"),
             worried = asset.mugshot("megaman_hub_worried"),
+            critical = asset.mugshot("megaman_critical"),
             full_synchro = asset.mugshot("megaman_hub_full_synchro"),
             evil = asset.mugshot("megaman_hub_dark"),
         },

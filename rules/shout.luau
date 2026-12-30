@@ -17,10 +17,9 @@
 
 local barriers = require("../lib/barriers")
 local effects = require("../lib/effects")
+local worried = require("./emotion/worried")
 
 local shout = {}
-
-type State = { shouted: boolean }
 
 -- What the heal does (the effect object's parameter 5): heal, charge the buster, raise a barrier.
 local HEAL, BUSTER, BARRIER = 0, 1, 2
@@ -52,13 +51,18 @@ local function gate(side: number, navi: Object): boolean
     if stats.mood == Mood.full_synchro then
         return false
     end
-    if stats.navi.forms ~= nil and battle.emotion(side) ~= Emotion.worried then
+    if stats.navi.forms ~= nil and not worried(side) then
         return false
     end
     if navi.hp > bit32.rshift(navi.max_hp, 2) then
         return false
     end
-    return not (rules.state() :: State).shouted
+    return battle.hud(side).mic
+end
+
+-- The round starts with the side's shout unspent.
+function shout.round_setup(side: number)
+    battle.hud(side).mic = true
 end
 
 -- The effect object's steps (its state 4's sub-states on the object's phase; its timer, `timer`).
@@ -179,8 +183,7 @@ function shout.mic_heard(side: number)
         return
     end
     battle.set_dimmed(true)
-    local state = rules.state() :: State
-    state.shouted = true
+    battle.hud(side).mic = false
     local stats = battle.navi(side)
     local row = 1
     if navi.collision.barrier ~= BarrierState.none then

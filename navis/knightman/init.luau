@@ -39,7 +39,7 @@ local navi: NaviDef = {
     buster_bonus = 1,
     move_lag = { 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10 },
     banners = { win = asset.banner("knightman_win"), lose = asset.banner("knightman_deleted") },
-    mugshot = asset.mugshot("knightman"),
+    mugshot = { normal = asset.mugshot("knightman"), critical = asset.mugshot("knightman_critical") },
     -- The no-running message's portrait: the speaker beside the box (L on the custom screen, 0x08023190: the run
     -- dialog's script 0x21, which script 3's navi check sends him to). Its words are locales/<lang>.toml's; the
     -- content's own (en) time it.

@@ -187,11 +187,13 @@ local function mugshots(set: Set, h: Hud)
     for picture = 5, 10 do
         push(colonel, picture, picture + DARK_PALETTES)
     end
-    -- MegaMan's critical, EXE5 DS's (./critical).
-    local drawn, inks = bytes.hex(critical.picture), bytes.hex(critical.palette)
-    local entry: { any } = { gba.tiles(drawn, 0, 0x100), gba.palette(inks, 0) }
-    table.insert(faces, entry)
-    table.insert(boxes, gba.tiles(drawn, 0x100, 0x80))
+    -- The critical ones, EXE5 DS's (./critical).
+    for _, c in critical do
+        local drawn, inks = bytes.hex(c.picture), bytes.hex(c.palette)
+        local entry: { any } = { gba.tiles(drawn, 0, 0x100), gba.palette(inks, 0) }
+        table.insert(faces, entry)
+        table.insert(boxes, gba.tiles(drawn, 0x100, 0x80))
+    end
     h.mugshots = faces
     h.mugshot_boxes = boxes
 end

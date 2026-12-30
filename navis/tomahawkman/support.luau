@@ -12,9 +12,10 @@ local supports = require("../../rules/party/supports")
 local tomahawkman = require("../tomahawkman").tomahawkman
 local big_slash_sprite = asset.sprite("big_slash")
 
--- His damage by the side's level (0x020CC294), its hit flags 0x9E.
+-- His damage by the side's level (0x020CC294), its counter strength (its hit flags 0x9E: that, and that it can't
+-- counter).
 local DAMAGE: { number } = { 40, 40, 40, 40, 50, 50, 70, 80, 90, 90 }
-local FLAGS = 0x9E
+local COUNTER = 0x1E
 -- His timer (0x02003E88: RNG2 bits 6–9 into 0x020CC2B0's offsets of 0x020CC2A8's ticks, weights 2/6/6/2).
 local TIMER: { number } = { 180, 180, 240, 240, 240, 240, 240, 240, 350, 350, 350, 350, 350, 350, 400, 400 }
 -- Of his side: the panels he searches from (0x020CC2C0: his side's own) and those he may stand on (0x020CC2D0: solid
@@ -238,7 +239,7 @@ function support.tick(side: number)
         reset(side)
         return
     end
-    party_support.send(support.actor, navi, x, y, flip, supports.damage(side, DAMAGE, FLAGS), m)
+    party_support.send(support.actor, navi, x, y, flip == 1, supports.damage(side, DAMAGE, COUNTER), m)
 end
 
 return support

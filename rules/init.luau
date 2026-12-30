@@ -489,7 +489,7 @@ local rules: Rules = {
         hit_swallowed = knightman_guard.hit_swallowed,
         -- A chip's use goes on: MegaMan's chip voice's draw in a party battle (./party).
         chip_ready = party.chip_ready,
-        -- EXE5 DS's shout into the microphone (./shout), which nothing in nettai makes.
+        -- EXE5 DS's shout into the microphone (./shout).
         mic_heard = shout.mic_heard,
         -- A chip attack's end: NumberMan's DiceBons in a party battle (navis/numberman/dice_bonus).
         chip_ended = numberman_dice_bonus.chip_ended,

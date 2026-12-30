@@ -3,17 +3,17 @@
 -- microphone, and once a battle the shout heals it, charges its buster or raises a barrier. The DS's own code (overlay
 -- 423's 0x022261A4 and its effect object T4 0x93, 0x02225FB0; no GBA counterpart). The engine carries the microphone's
 -- level in each tick's input (`battle.mic_level`), and asks the rules each fight tick a side's isn't 0 (`mic_heard`,
--- where the DS's battle runs 0x022261A4: after the supports, before the navis copy their input). Nothing in nettai sets
--- the level, so in every match and replay this never runs. (A DS recording of a netbattle shows the level reaching the
--- input record and no heal: which of the gate's conditions held it back there is open.)
+-- where the DS's battle runs 0x022261A4: after the supports, before the navis copy their input). The level is 1 to 3
+-- there: what the DS's 0 to 255 comes to by the shout's own lines (30 or more 1, over 0x28 2, over 0x4B 3; under 30 it
+-- hears nothing). (A DS recording of a netbattle shows the level reaching the input record and no heal: which of the
+-- gate's conditions held it back there is open.)
 --
 -- The trigger (0x022261A4), when the gate passes (0x02226278: the navi on the field not in Full Synchro; MegaMan, if he
 -- fights, worried, EXE5's emotion 1; its HP a quarter of its maximum or less; the side's shout not spent this battle)
--- and the battle is neither dimmed, over nor paused, and the level is 30 or more: the battle dims, the shout is spent
--- (the side's battle flag 0x800 or 0x1000), and the heal comes, its kind by a draw of the shared RNG from a row by the
--- navi (a barrier on it; its buster's levels together 7 or more), its strength by the level (over 0x4B 2, over 0x28 1,
--- else 0). (The DS also sets its save's event flags 0x2E8 and 0x2E9, and offline refuses a shout in some story states:
--- the save's.)
+-- and the battle is neither dimmed, over nor paused: the battle dims, the shout is spent (the side's battle flag 0x800
+-- or 0x1000), and the heal comes, its kind by a draw of the shared RNG from a row by the navi (a barrier on it; its
+-- buster's levels together 7 or more), its strength by the level. (The DS also sets its save's event flags 0x2E8 and
+-- 0x2E9, and offline refuses a shout in some story states: the save's.)
 
 local barriers = require("../lib/barriers")
 local effects = require("../lib/effects")
@@ -21,9 +21,6 @@ local effects = require("../lib/effects")
 local shout = {}
 
 type State = { shouted: boolean }
-
--- The level a shout needs, and its strengths' lines.
-local LOUD, STRONGER, STRONGEST = 0x1E, 0x28, 0x4B
 
 -- What the heal does (the effect object's parameter 5): heal, charge the buster, raise a barrier.
 local HEAL, BUSTER, BARRIER = 0, 1, 2
@@ -181,10 +178,6 @@ function shout.mic_heard(side: number)
     if battle.dimmed() or battle.over() or battle.paused() then
         return
     end
-    local level = battle.mic_level(side)
-    if level < LOUD then
-        return
-    end
     battle.set_dimmed(true)
     local state = rules.state() :: State
     state.shouted = true
@@ -197,7 +190,7 @@ function shout.mic_heard(side: number)
         row += 2
     end
     local kind = ROWS[row][bit32.band(bit32.rshift(battle.rng_positive(), 5), 0xF) + 1]
-    local strength = if level > STRONGEST then 2 elseif level > STRONGER then 1 else 0
+    local strength = battle.mic_level(side) - 1
     local o = battle.spawn(shout.kind)
     if o then
         -- (It runs through the dimming it starts, which only its end lifts.)

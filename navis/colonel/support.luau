@@ -36,7 +36,7 @@ local function raise(me: Object)
     if me.phase_init == 0 then
         me.anim = ANIM_RAISE
         me.timer = RAISE_TICKS
-        attachment.attach(me, tank_cannon.cannon, "held", { anim = 0, while_dimmed = true })
+        attachment.attach(me, tank_cannon.cannon, "held", { anim = 0 })
         me.phase_init = 4
         return
     end

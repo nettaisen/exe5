@@ -35,7 +35,7 @@ local HIT_AT, SWING_ENDS, SWING_Z = 0xA, 0x32, 0x10_0000
 local function swing(me: Object)
     if me.phase_init == 0 then
         me.anim = ANIM_SWING
-        attachment.attach(me, SWORD, "related", { anim = SWORD_ANIM, while_dimmed = true })
+        attachment.attach(me, SWORD, "related", { anim = SWORD_ANIM })
         battle.play_sound(SWING_SOUND)
         me.timer = 0
         me.phase_init = 4

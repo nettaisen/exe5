@@ -7,7 +7,8 @@
 -- The steps they share: the lead-in (4 ticks; the DS lights the navi's button on the bottom screen, the local side's),
 -- the appearance (animation 3, the appearing sound), the navi's attack (its own), the warp out (animation 4, 5 ticks,
 -- then hidden, its panel and parts given up) and the lead-out (4 ticks; the button goes dark), then it is destroyed:
--- its member no longer busy. It doesn't run while the battle is dimmed; every tick it is shown (to a viewer whose navi
+-- its member no longer busy. It doesn't run while the battle is dimmed, nor does what it holds animate
+-- then (the attachment word's third byte 0: 0x021FE678 and the others'); every tick it is shown (to a viewer whose navi
 -- isn't blind to the other side's).
 
 local party = require("../rules/party")

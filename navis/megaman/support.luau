@@ -120,7 +120,7 @@ local function buster(me: Object)
         if me.phase_init == 0 then
             me.anim = 8
             me.timer = 0
-            attachment.attach(me, CANNON, "related", { anim = 0, while_dimmed = true })
+            attachment.attach(me, CANNON, "related", { anim = 0 })
             me.phase_init = 4
             return
         end
@@ -149,7 +149,7 @@ local function sword(me: Object)
         if me.phase_init == 0 then
             me.anim = 5
             battle.play_sound(SWING_SOUND)
-            attachment.attach(me, SWORD_LOOK, "related", { anim = 0, while_dimmed = true })
+            attachment.attach(me, SWORD_LOOK, "related", { anim = 0 })
             me.timer = 0x15
             me.phase_init = 4
         end
@@ -185,7 +185,7 @@ local function bomb(me: Object)
     if me.phase == 0 then
         if me.phase_init == 0 then
             me.anim = 6
-            attachment.attach(me, BOMB_LOOK, "related", { anim = 0, while_dimmed = true })
+            attachment.attach(me, BOMB_LOOK, "related", { anim = 0 })
             battle.play_sound(THROW_SOUND)
             me.timer = 0
             me.phase_init = 4

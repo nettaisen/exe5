@@ -63,7 +63,7 @@ local function fire(me: Object)
         battle.play_sound(SHOT_SOUND)
         local z = HEIGHTS[bit32.band(battle.rng_positive(), 3) + 1]
         bullets.fire(bullet.kind, me, me.panel_x + me.facing, me.panel_y, z, SHOT, me.element, me.damage_word)
-        attachment.attach(me, FLASH, "related", { anim = 0, while_dimmed = true })
+        attachment.attach(me, FLASH, "related", { anim = 0 })
     end
     me.timer += 1
     if me.timer > 2 then

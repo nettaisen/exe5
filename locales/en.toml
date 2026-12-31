@@ -487,19 +487,19 @@ language = "en"
 "undershirt" = { name = "UnderSht", long_name = "Undershirt", description = "Keep 1HP\neven on\nhard hit" }
 
 [partycust_programs]
-"party_hp_50" = { name = "P.HP+50", long_name = "Party HP +50", description = "Party\nHP Max\n+50" }
-"party_hp_100" = { name = "P.HP+100", long_name = "Party HP +100", description = "Party\nHP Max\n+100" }
-"party_hp_200" = { name = "P.HP+200", long_name = "Party HP +200", description = "Party\nHP Max\n+200" }
-"party_hp_300" = { name = "P.HP+300", long_name = "Party HP +300", description = "Party\nHP Max\n+300" }
-"party_attack_1" = { name = "P.Atk+1", long_name = "Party Attack +1", description = "Party\nNavi atk\n+1" }
-"party_attack_2" = { name = "P.Atk+2", long_name = "Party Attack +2", description = "Party\nNavi atk\n+2" }
-"party_attack_3" = { name = "P.Atk+3", long_name = "Party Attack +3", description = "Party\nNavi atk\n+3" }
-"party_chip_30" = { name = "P.Chp+30", long_name = "Party Chip +30", description = "Special\nChip atk\n+30" }
-"party_chip_40" = { name = "P.Chp+40", long_name = "Party Chip +40", description = "Special\nChip atk\n+40" }
-"party_chip_50" = { name = "P.Chp+50", long_name = "Party Chip +50", description = "Special\nChip atk\n+50" }
-"party_battle_pack_1" = { name = "P.Btlpk1", long_name = "Party Battle Pack 1", description = "Slightly\nincreases\nNavi pow" }
-"party_battle_pack_2" = { name = "P.Btlpk2", long_name = "Party Battle Pack 2", description = "Majorly\nincreases\nNavi pow" }
-"party_support" = { name = "P.Spport", long_name = "Party Support", description = "Party Navi\nsupport\nprogram" }
+"party_hp_50" = { name = "P.HP+50", long_name = "HP +50", description = "Party\nHP Max\n+50" }
+"party_hp_100" = { name = "P.HP+100", long_name = "HP +100", description = "Party\nHP Max\n+100" }
+"party_hp_200" = { name = "P.HP+200", long_name = "HP +200", description = "Party\nHP Max\n+200" }
+"party_hp_300" = { name = "P.HP+300", long_name = "HP +300", description = "Party\nHP Max\n+300" }
+"party_attack_1" = { name = "P.Atk+1", long_name = "Attack +1", description = "Party\nNavi atk\n+1" }
+"party_attack_2" = { name = "P.Atk+2", long_name = "Attack +2", description = "Party\nNavi atk\n+2" }
+"party_attack_3" = { name = "P.Atk+3", long_name = "Attack +3", description = "Party\nNavi atk\n+3" }
+"party_chip_30" = { name = "P.Chp+30", long_name = "Chip +30", description = "Special\nChip atk\n+30" }
+"party_chip_40" = { name = "P.Chp+40", long_name = "Chip +40", description = "Special\nChip atk\n+40" }
+"party_chip_50" = { name = "P.Chp+50", long_name = "Chip +50", description = "Special\nChip atk\n+50" }
+"party_battle_pack_1" = { name = "P.Btlpk1", long_name = "Battle Pack 1", description = "Slightly\nincreases\nNavi pow" }
+"party_battle_pack_2" = { name = "P.Btlpk2", long_name = "Battle Pack 2", description = "Majorly\nincreases\nNavi pow" }
+"party_support" = { name = "P.Spport", long_name = "Support", description = "Party Navi\nsupport\nprogram" }
 
 [patch_cards]
 "alpha" = { name = "Alpha", long_name = "Alpha" }

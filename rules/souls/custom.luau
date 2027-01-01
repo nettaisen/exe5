@@ -345,8 +345,9 @@ end
 -- is given this round.
 function custom_souls.confirmed(side: number)
     local s = rules.state() :: State
-    -- (0x08024EC0: the soul MegaMan is in first: ColonelSoul's arm chip.)
-    local part = united(side)
+    -- (0x08024EC0: the soul whose slots are on this screen first: ColonelSoul's arm chip. A screen a switch on it
+    -- gave another party member has no soul slots, so `slots_of` is nil there.)
+    local part = slots_of(side)
     if part ~= nil and part.confirmed ~= nil then
         part.confirmed(side, s)
     end
